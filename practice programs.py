@@ -1,2 +1,0 @@
-cd practice-code
-code .
